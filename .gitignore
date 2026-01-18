@@ -1,0 +1,7 @@
+# compile_flags.txt
+**/.DS_Store
+# **/*.db
+**/bin/
+**/obj/
+**/logs/
+
